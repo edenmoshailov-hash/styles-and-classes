@@ -1,0 +1,175 @@
+<!-- <head>
+    <title>className Example</title>
+    <style>
+        .red { color: red; }
+        .blue { color: blue; }
+        .green {color: green;}
+    </style>
+  </head>
+  <body>
+    <div id="MyId" class="items">
+      <p class="parag">This is the first paragraph.</p>
+      <p class="parag">This is the second paragraph.</p>
+      <p class="parag">This is the third paragraph.</p>
+    </div>
+    
+    <button onClick="changeColor('red')">Make Red</button>
+    <button onClick="changeColor('blue')">Make Blue</button>
+    <button onClick="changeColor('green')">Make Green</button>
+
+      <script>
+          function changeColor(color) {
+            const mainDiv = document.getElementById('MyId');
+           mainDiv.className = 'items ' + color;
+          }
+      </script>
+  </body> -->
+
+
+
+
+  <!-- <head>
+    <title>Toggle Theme</title>
+    <style>
+        .light-theme {
+            background-color: white;
+            color: black;
+        }
+        .dark-theme {
+            background-color: black;
+            color: white;
+        }
+    </style>
+</head>
+<body class="light-theme">
+    <p>This is a sample paragraph.</p>
+    <button onClick="toggleTheme()">Toggle Theme</button>
+
+    <script>
+        function toggleTheme() {
+           const element = document.body;
+        element.classList.toggle("dark-theme");
+        }
+    </script>
+</body> -->
+
+
+
+
+
+
+
+<!-- <head>
+    <meta charset="UTF-8">
+<style>
+        .box { width: 200px; padding: 20px; background: lightblue; border: 1px solid blue; }
+        .hidden { display: none; }
+    </style>
+</head>
+<body>
+
+    <div id="myDiv" class="box">task4</div>
+    <br>
+    <button onclick="toggleVisibility()">הצג / הסתר</button>
+
+    <script>
+        function toggleVisibility() {
+           
+            const element = document.getElementById("myDiv");
+            element.classList.toggle("hidden");
+        }
+    </script>
+
+</body> -->
+
+
+
+
+
+<!-- <head>
+    <meta charset="UTF-8">
+    <style>
+        #display {
+            width: 300px;
+            min-height: 100px;
+            border: 2px solid #333;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+            font-size: 20px;
+            border-radius: 10px;
+        }
+        button {
+            padding: 10px 20px;
+            margin: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>משימה 5:ם</h2>
+
+    <div id="display">לחץ על כפתור כדי לראות תוכן</div>
+
+    <button onclick="showTab(0)">טאב 1</button>
+    <button onclick="showTab(1)">טאב 2</button>
+    <button onclick="showTab(2)">טאב 3</button>
+
+    <script>
+      
+        const tabTexts = [
+            "1", 
+            "כ2", 
+            "3"
+        ];
+
+       
+        function showTab(index) {
+           
+            const displayDiv = document.getElementById("display");
+            displayDiv.innerText = tabTexts[index];
+        }
+    </script>
+
+</body> -->
+
+
+
+
+<!-- <head>
+    <meta charset="UTF-8">
+    <style>
+       
+        .selected {
+            color: red;
+            font-weight: bold;
+        }
+        
+        li {
+            cursor: pointer;
+            margin: 5px;
+            list-style: none;
+            padding: 5px;
+            border: 1px solid #ddd;
+            width: fit-content;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>משימה 6: ה</h2>
+    <ul>
+        <li onclick="toggleRed(this)">אובייקט מספר 1</li>
+        <li onclick="toggleRed(this)">אובייקט מספר 2</li>
+        <li onclick="toggleRed(this)">אובייקט מספר 3</li>
+        <li onclick="toggleRed(this)">אובייקט מספר 4</li>
+    </ul>
+
+    <script>
+        function toggleRed(element) {
+            element.classList.toggle("selected");
+        }
+    </script>
+
+</body> -->
